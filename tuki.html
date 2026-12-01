@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lukien – tuki</title>
+<style>
+  :root {
+    --sky: #cfeefc; --card: #fffaf1; --ink: #4b3427; --soft: #7a5c48; --line: #5a3d2b; --link: #3d7f24;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --sky: #1d2b33; --card: #2a2420; --ink: #f6ead8; --soft: #d6c3ad; --line: #a88a70; --link: #8fd16a; }
+  }
+  :root[data-theme="dark"] { --sky: #1d2b33; --card: #2a2420; --ink: #f6ead8; --soft: #d6c3ad; --line: #a88a70; --link: #8fd16a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--sky); color: var(--ink);
+    font: 17px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 24px 16px 48px;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  header svg { width: 48px; height: 48px; flex: none; }
+  header p { margin: 0; color: var(--soft); }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0; }
+  section { background: var(--card); border: 3px solid var(--line); border-radius: 22px; padding: 20px 20px 8px; margin-bottom: 20px; }
+  h2 { font-size: 21px; margin: 0 0 12px; }
+  h3 { font-size: 17px; margin: 20px 0 6px; }
+  p, li { overflow-wrap: anywhere; }
+  ol, ul { padding-left: 22px; }
+  a { color: var(--link); font-weight: 600; }
+  .contact { font-size: 19px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <rect x="8" y="10" width="48" height="48" rx="13" fill="#5a3d2b"/>
+      <rect x="8" y="5" width="48" height="48" rx="13" fill="#ffcb52" stroke="#5a3d2b" stroke-width="3.5"/>
+      <path d="M25 16v24h15" fill="none" stroke="#5a3d2b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <h1>Lukien</h1>
+      <p>Tuki</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Tuki</h2>
+    <p class="contact">Kysyttävää, palautetta tai ongelmia? <a href="https://github.com/VRolandFIN/lukien-sivut/issues/new?template=palaute.md">Kirjoita viesti</a></p>
+    <p>Viestit kulkevat GitHub-palvelun kautta. Viestin lähettäminen vaatii ilmaisen GitHub-tunnuksen. Viestit ja vastaukset näkyvät julkisesti, joten älä kirjoita niihin nimiä tai muita henkilötietoja. Vastaan yleensä muutaman päivän kuluessa. <a href="https://github.com/VRolandFIN/lukien-sivut/issues">Aiemmat viestit ja vastaukset</a></p>
+
+    <h3>Pelistä lyhyesti</h3>
+    <p>Lukien on rauhallinen sanapeli lapselle, joka tutustuu kirjaimiin ja opettelee lukemaan ja kirjoittamaan. Ruudulla on kuva ja sen alla tyhjät laatikot. Lapsi raahaa kirjaimet laatikoihin, ja kuvasta tulee sana. Pelissä ei voi epäonnistua, eikä siinä ole pisteitä, aikarajoja eikä mainoksia.</p>
+
+    <h3>Näin pelataan</h3>
+    <ol>
+      <li>Valitse valikon alareunasta <b>Lyhyet sanat</b> tai <b>Pidemmät sanat</b>.</li>
+      <li>Raahaa kirjaimet ruudun alalaidasta kuvan alla oleviin laatikoihin. Oikea kirjain loksahtaa paikalleen, ja väärä tipahtaa takaisin.</li>
+      <li>Kun sana on valmis, seuraava sana tulee itsestään. Oikean yläkulman talonappi vie takaisin valikkoon.</li>
+    </ol>
+
+    <h3>Haamukirjaimet ja vihjeet</h3>
+    <p>Uudessa sanassa laatikoissa on haaleat oikeat kirjaimet. Kun sana on kerran kirjoitettu, se tulee seuraavalla kerralla ilman niitä. Jos sana ei etene, oikea kirjain hypähtää vihjeeksi. Kuvan napautus sanoo sanan uudelleen.</p>
+
+    <h3>Kortisto</h3>
+    <p>Valikon vasemman yläkulman napista aukeaa kortisto, jossa jokainen pelin sana on kortti. Virheettä ja ilman haamukirjaimia kirjoitetut sanat ovat kultaisia ja tähdellisiä, harjoiteltavat sanat ovat omana ryhmänään, ja vielä kirjoittamattomat ovat harmaina. Kortin napautus sanoo sanan.</p>
+
+    <h3>Asetukset</h3>
+    <p>Valikon oikean yläkulman rattaasta aukeavat <b>Asetukset</b>. Niistä saa pois päältä musiikin, äänitehosteet, sanat ääneen ja haamukirjaimet. Haamukirjainten valinta näkyy seuraavasta sanasta lähtien. Asetusten alareunassa on tämän sivun osoite.</p>
+
+    <h3>Tallennus</h3>
+    <p>Asetukset, sanapakkojen kohta ja kortisto tallentuvat vain laitteeseen. Ne poistuvat, jos peli poistetaan. Laitteen varmuuskopiosta palautettaessa ne tulevat mukana.</p>
+
+    <h3>Ei ääntä?</h3>
+    <p>Tarkista laitteen äänenvoimakkuus ja äänetön tila sekä pelin asetuksista musiikki, äänitehosteet ja sanat ääneen.</p>
+
+    <h3>Tietosuoja</h3>
+    <p>Peli ei kerää mitään tietoja. Lue <a href="tietosuoja.html">tietosuojaseloste</a>.</p>
+  </section>
+</main>
+</body>
+</html>

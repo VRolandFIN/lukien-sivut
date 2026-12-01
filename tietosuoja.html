@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lukien – tietosuoja</title>
+<style>
+  :root {
+    --sky: #cfeefc; --card: #fffaf1; --ink: #4b3427; --soft: #7a5c48; --line: #5a3d2b; --link: #3d7f24;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --sky: #1d2b33; --card: #2a2420; --ink: #f6ead8; --soft: #d6c3ad; --line: #a88a70; --link: #8fd16a; }
+  }
+  :root[data-theme="dark"] { --sky: #1d2b33; --card: #2a2420; --ink: #f6ead8; --soft: #d6c3ad; --line: #a88a70; --link: #8fd16a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--sky); color: var(--ink);
+    font: 17px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 24px 16px 48px;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  header svg { width: 48px; height: 48px; flex: none; }
+  header p { margin: 0; color: var(--soft); }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0; }
+  section { background: var(--card); border: 3px solid var(--line); border-radius: 22px; padding: 20px 20px 8px; margin-bottom: 20px; }
+  h2 { font-size: 21px; margin: 0 0 12px; }
+  h3 { font-size: 17px; margin: 20px 0 6px; }
+  p, li { overflow-wrap: anywhere; }
+  ul { padding-left: 22px; }
+  a { color: var(--link); font-weight: 600; }
+  .lead { font-size: 19px; font-weight: 600; }
+  .date { color: var(--soft); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <rect x="8" y="10" width="48" height="48" rx="13" fill="#5a3d2b"/>
+      <rect x="8" y="5" width="48" height="48" rx="13" fill="#ffcb52" stroke="#5a3d2b" stroke-width="3.5"/>
+      <path d="M25 16v24h15" fill="none" stroke="#5a3d2b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <h1>Lukien</h1>
+      <p>Tietosuojaseloste</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Tietosuojaseloste</h2>
+    <p class="lead">Lukien ei kerää, tallenna eikä lähetä mitään tietoja sinusta tai lapsesta.</p>
+    <p class="date">Voimassa 1.12.2026 alkaen.</p>
+
+    <h3>Mitä peli ei tee</h3>
+    <ul>
+      <li>Pelissä ei ole kirjautumista, käyttäjätiliä, mainoksia, ostoja, analytiikkaa eikä seurantaa.</li>
+      <li>Peli ei ota yhteyttä verkkoon. Kaikki kuvat, äänet, musiikki ja fontit ovat sovelluksen sisällä.</li>
+      <li>Pelissä ei ole kolmansien osapuolten palveluja, jotka keräisivät tietoja, eikä linkkejä ulos pelistä.</li>
+      <li>Peli ei käytä kameraa, mikrofonia, sijaintia, yhteystietoja eikä kuvia.</li>
+    </ul>
+
+    <h3>Mitä laitteeseen tallentuu</h3>
+    <p>Asetukset, kohta, johon sanapakassa jäätiin, ja kortisto (mitkä sanat on kirjoitettu ja saivatko ne tähden) tallentuvat vain laitteeseen, jolla peliä pelataan. Ne eivät lähde laitteesta kehittäjälle eikä kenellekään muulle. Laitteen omat varmuuskopiot (esimerkiksi iCloud-varmuuskopio) voivat sisältää nämä tiedot samaan tapaan kuin muidenkin sovellusten tiedot. Tiedot poistuvat, kun peli poistetaan laitteesta.</p>
+
+    <h3>Lapset</h3>
+    <p>Peli on tehty pienille lapsille. Koska peli ei kerää mitään tietoja, lapsesta ei ole tallessa mitään, mitä pitäisi luovuttaa tai poistaa.</p>
+
+    <h3>Muutokset</h3>
+    <p>Jos seloste muuttuu, uusi versio julkaistaan tällä sivulla uuden päivämäärän kanssa.</p>
+
+    <h3>Yhteydenotto</h3>
+    <p>Ohjeet yhteydenottoon ovat <a href="tuki.html">tukisivulla</a>.</p>
+  </section>
+</main>
+</body>
+</html>
